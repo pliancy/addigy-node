@@ -13,7 +13,7 @@ jobs:
       - name: Use Node.js 6
         uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
-          node-version: 26.13.1
+          node-version: 26.15.0
 
       - name: Install Dependencies
         run: yarn
